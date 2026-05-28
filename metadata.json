@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation",
+  "description": "A complete, beautiful single-page website for She Can Foundation — an NGO empowering women and girls through education, mentorship, and community support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
